@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #222;
+}
+
+.glow-btn {
+    padding: 15px 30px;
+    font-size: 1.5em;
+    color: white;
+    background: #111;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 5px #0ff;
+    }
+    to {
+        box-shadow: 0 0 20px #0ff, 0 0 30px #0ff;
+    }
+}
+
+

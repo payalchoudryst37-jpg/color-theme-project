@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Theme Switcher</title>
+    <link rel="stylesheet" href="task.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#"> <i class="ri-home-line"></i>Home</a></li>
+            <li><a href="#"><i class="ri-message-2-line"></i>About</a></li>
+            <li><a href="#"><i class="ri-settings-2-line"></i>Service</a></li>       
+            <li><a href="#"><i class="ri-t-shirt-line"></i>Themes</a></li>
+            <li><a href="#"><i class="ri-phone-line"></i>Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1 id="greeting">Welcome!</h1>
+        <p id="clock">00:00:00</p>
+        <p id="quote"></p>
+    </header>
+
+    <div class="buttons">
+        <button onclick="changeTheme('light')">Light Theme</button>
+        <button onclick="changeTheme('dark')">Dark Theme</button>
+        <button onclick="changeTheme('purple')">Purple Theme</button>
+        <button onclick="showRandomNumber()">Show Random Number</button>
+        <button onclick="resetTheme()">Reset  Theme</button>
+        <button onclick="applyRandomBackground()">Different Color</button>
+    </div>
+
+    <p id="extraOutput"></p>
+
+    <script src="task.js"></script>
+</body>
+</html>

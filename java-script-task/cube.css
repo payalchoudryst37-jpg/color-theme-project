@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+}
+
+.cube {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  transform-style: preserve-3d;
+  animation: rotateCube 8s infinite linear;
+}
+
+.face {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 2px solid #fff;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5em;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+.front  { transform: translateZ(100px); background: rgba(255, 0, 0, 0.5); }
+.back   { transform: rotateY(180deg) translateZ(100px); background: rgba(0, 255, 0, 0.5); }
+.right  { transform: rotateY(90deg) translateZ(100px); background: rgba(0, 0, 255, 0.5); }
+.left   { transform: rotateY(-90deg) translateZ(100px); background: rgba(255, 255, 0, 0.5); }
+.top    { transform: rotateX(90deg) translateZ(100px); background: rgba(0, 255, 255, 0.5); }
+.bottom { transform: rotateX(-90deg) translateZ(100px); background: rgba(255, 0, 255, 0.5); }
+
+@keyframes rotateCube {
+  from { transform: rotateX(0deg) rotateY(0deg); }
+  to { transform: rotateX(360deg) rotateY(360deg); }
+}
